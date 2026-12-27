@@ -1,0 +1,8 @@
+name: 'Mijia Smart Air Purifier 6'
+packageKey: 'Mijia Air Purifier 6 Driver'
+description: 'Mijia Smart Air Purifier 6 (xiaomi.airp.mb5) over the local network using MIoT: temperature, humidity, PM1/PM2.5/PM10, filter life, mode, fan level, anion, UV, buzzer, child lock and display.'
+developer: 'ErtLabs'
+vendorSupportInformation: 'https://github.com/ertlabs/smartthings-mijia-air-purifier-6'
+permissions:
+  lan: {}
+  discovery: {}
